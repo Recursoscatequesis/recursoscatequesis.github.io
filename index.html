@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8">
+<title>Recursos Catequesis</title>
+<meta name="claude:search" content="Tienda de cuadernillos de catequesis en PDF para primaria y secundaria. Se eligen tomos en un vitral o en el catálogo, se ve el total con packs y se arma el pedido por WhatsApp. Incluye pedidos personalizados de santos patronos y advocaciones marianas. Estética de vitral en celeste, amarillo y rubí.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Asap:wght@400;600;700&family=Grenze:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10163a);--ink:light-dark(#1a1d4d,#eef3ff);--sky:light-dark(#a6d7f3,#1c3f86);--pale:light-dark(#e6f4fc,#182250);--line:light-dark(#1a1d4d33,#eef3ff40);--ruby:#c2143f;--sun:#ffcf3f;--lead:#1a1d4d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Asap,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3{font-family:Grenze,Georgia,serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,52px)}h2{font-size:clamp(33px,4vw,44px)}h3{font-size:26px}
+p{margin:12px 0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.sky{background:var(--sky)}.pale{background:var(--pale)}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;padding:8px max(5vw,16px);background:var(--sky)}
+nav b{font:700 27px Grenze,Georgia,serif;margin-right:auto}
+nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
+#hero{padding-top:12px}
+#hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border:2px solid var(--ink);border-radius:8px;background:none;color:var(--ink);font:600 16px Asap,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.main{background:var(--ruby);border-color:var(--ruby);color:#fff}.btn:disabled{opacity:.4;cursor:default}.btn:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#rosa{width:100%;max-width:560px;display:block;margin:auto}
+#rosa g[role]{cursor:pointer;outline:none}#rosa g[role]:hover .v,#rosa g[role]:focus-visible .v{stroke:#fff;stroke-width:7}
+#rosa text{font-family:Grenze,Georgia,serif;font-weight:700}
+.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:none;color:inherit;font:600 16px Asap,sans-serif;min-height:44px;padding:6px 16px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.seg button:focus-visible{outline-offset:-5px}
+#cat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:30px 22px;margin-top:28px}
+#cat article{display:flex;flex-direction:column}#cat img{width:100%;height:auto;aspect-ratio:516/730;display:block;border-radius:4px 10px 10px 4px;box-shadow:0 0 0 1px var(--line)}#cat ul{margin:0 0 12px;padding-left:18px;font-size:15px}#cat summary{padding:10px 0;font-size:15px}#cat details{border:0}
+#cat h3{margin-top:12px}#cat p{margin:4px 0 8px;font-size:15px}#cat .btn{margin-top:auto;width:100%}
+#cat .btn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ver{align-self:start;min-height:44px;padding:0;border:0;background:none;color:inherit;font:600 15px Asap,sans-serif;text-decoration:underline;text-align:left;cursor:pointer}
+dialog{width:min(96vw,760px);height:94vh;height:94dvh;max-height:none;padding:0;border:0;border-radius:12px;background:var(--bg);color:var(--ink);overflow:hidden}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#1a1d4dcc}
+.mh,.mf{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:10px 16px}.mh h2{font-size:26px}
+.mh button{min-height:44px;border:0;background:none;color:inherit;font:600 16px Asap,sans-serif;text-decoration:underline;cursor:pointer}
+#mu-p{flex:1;min-height:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--sky)}#mu-p div{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:center;display:grid;place-items:center;padding:8px}#mu-p img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
+#mu-n{min-width:52px;text-align:center}
+@media(max-width:480px){#cat{grid-template-columns:1fr 1fr;gap:26px 14px}#cat .btn{padding:8px 6px}}
+#packs{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:18px;margin-top:28px}
+#packs article{padding:26px;border-radius:12px;background:var(--sun);color:var(--lead);display:flex;flex-direction:column}
+#packs article:nth-child(2){background:var(--sky);color:var(--ink)}#packs article:nth-child(3){background:var(--ruby);color:#fff}
+#packs strong{font:700 clamp(42px,5vw,60px)/1 Grenze,Georgia,serif;margin:12px 0 4px}
+#packs .btn{margin-top:auto;border-color:currentColor;color:inherit}#packs p{margin:4px 0 18px}
+#grupo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 48px;align-items:center;margin-top:28px;padding:26px;border-radius:12px;background:var(--bg);border:2px solid var(--ink)}#grupo h3{font-size:clamp(28px,3.4vw,36px)}#grupo p{margin:10px 0}#grupo label{display:block;margin-bottom:12px}#grupo strong{font:700 clamp(36px,4vw,48px)/1 Grenze,Georgia,serif}#grupo .btn{width:100%}
+#pers .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+#pers svg{width:100%;max-width:300px;display:block;margin:24px auto 0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{font-weight:600;font-size:15px}
+.w{grid-column:1/-1}
+input,select{display:block;width:100%;min-height:48px;margin-top:5px;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:16px Asap,sans-serif}
+ol{list-style:none;padding:0;margin:28px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+ol li{border-top:6px solid var(--ruby);padding-top:14px}ol p{margin:6px 0}
+#alias{font:700 clamp(28px,4vw,42px)/1.1 Grenze,Georgia,serif;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+details{border-bottom:2px solid var(--line)}summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}details p{margin-top:0}
+footer{background:var(--ruby);color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:16px 48px;align-items:center;justify-content:space-between}
+footer .btn{color:#fff;border-color:#fff}footer p{margin:4px 0}
+#bar{position:fixed;inset:auto 0 0;z-index:5;background:var(--lead);color:#fff;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;border-top:1px solid #ffffff40}
+#bar .btn{min-height:44px;padding:6px 16px}#bar b{font-size:19px}#bar button{color:#fff;background:none;border:0;text-decoration:underline;font:15px Asap,sans-serif;min-height:44px;cursor:pointer}
+#bar :focus-visible{outline-color:#fff}#tip{color:var(--sun)!important}[hidden]{display:none!important}
+@media(max-width:820px){#packs,#pers .in,.two,#grupo{grid-template-columns:1fr}.two{gap:24px}ol{grid-template-columns:1fr 1fr}#packs .btn{margin-top:4px}}
+@media(max-width:640px){#hero .in{grid-template-columns:1fr}nav a{font-size:15px}nav b{width:100%}nav{gap:0 16px}}
+@media(max-width:460px){form,ol{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav aria-label="Principal"><b>Recursos Catequesis</b><a href="#catalogo">Cuadernillos</a><a href="#precios">Packs</a><a href="#pers">Personalizados</a><a href="#comprar">Cómo comprar</a></nav>
+<header id="hero" class="band sky"><div class="in">
+ <div><h1>Cuadernillos de catequesis para toda la escuela</h1>
+ <p>Once tomos en PDF, de primer grado al último año de secundaria, con guía para el catequista. Para parroquias, catequistas y colegios.</p>
+ <p>Tocá un pétalo del vitral para sumar ese tomo a tu pedido.</p>
+ <div class="row"><a class="btn main" href="#catalogo">Ver cuadernillos</a><a class="btn" href="#pers">Pedir personalizado</a></div></div>
+ <svg id="rosa" viewBox="-272 -272 544 544" role="group" aria-label="Vitral con los once tomos"></svg>
+</div></header>
+<main>
+<section id="catalogo" class="band"><div class="in">
+ <h2>Elegí el tomo de cada curso</h2>
+ <p>¿Cómo se organiza la escuela en tu provincia? Los tomos son los mismos; cambia el curso al que corresponden.</p>
+ <div class="row"><div class="seg" id="dist" role="group" aria-label="Organización escolar"><button data-d="7">7 de primaria + 5 de secundaria</button><button data-d="6">6 + 6</button></div>
+ <div class="seg" id="fil" role="group" aria-label="Filtrar por nivel"><button data-f="">Todos</button><button data-f="p">Primaria</button><button data-f="s">Secundaria</button></div></div>
+ <div id="cat"></div><p><small id="nota"></small></p><p id="sexto" hidden><a class="btn" id="sexto-ir" target="_blank" rel="noopener">Encargar el de 6° año</a></p>
+</div></section>
+<section id="precios" class="band pale"><div class="in"><h2>Llevar el nivel completo</h2><p>Cada cuadernillo suelto cuesta <span id="unit"></span>. Todos los precios están en pesos argentinos.</p><div id="packs"></div><p id="nota2">Éxodo está en los dos niveles, porque se usa en 7° grado o en 1° año. En la colección completa va una sola vez.</p>
+ <div id="grupo"><div><h3>Para grupos: <span id="g-un"></span> cada ejemplar</h3><p>Llevando más de <span id="g-min"></span> ejemplares del mismo tomo. Recibís el PDF con permiso para imprimir o fotocopiar la cantidad que compraste, más la guía para el catequista.</p><p>¿Necesitás otra cantidad o varios tomos para tu grupo? <a id="g-otro" target="_blank" rel="noopener">Escribime y acordamos el precio</a>.</p></div>
+ <div><label>Tomo<select id="g-tomo"></select></label><label>Cantidad de ejemplares<input id="g-cant" type="number" inputmode="numeric" step="1" value="25"></label><p id="g-res" aria-live="polite"></p><a class="btn main" id="g-ir" target="_blank" rel="noopener"></a></div></div></div></section>
+<section id="pers" class="band"><div class="in">
+ <div><h2>Un cuadernillo pensado para tu comunidad</h2><p>Preparo material a pedido para catequistas, parroquias y colegios: el santo patrono de tu comunidad, una advocación mariana o los temas que necesites trabajar.</p><p>Los personalizados tienen un precio aparte. Contame qué necesitás y te paso el presupuesto.</p>
+ <svg viewBox="0 0 300 400" role="img" aria-label="Vitral con la figura de la Virgen María"><defs><clipPath id="arc"><path d="M14 392V160Q14 60 150 10Q286 60 286 160V392Z"/></clipPath></defs><g clip-path="url(#arc)" stroke="#1a1d4d" stroke-width="5" stroke-linejoin="round"><path fill="#ffcf3f" d="M0 0H300V400H0Z"/><path fill="#ffe48f" d="M150 150L-60 -20V90ZM150 150L360 -20V90ZM150 150L70 -60H230ZM150 150L-80 200V320ZM150 150L380 200V320Z"/><circle cx="150" cy="142" r="78" fill="#fff6d6"/><path fill="#fff" d="M110 190H190L215 400H85Z"/><path fill="#2f6fd0" d="M150 74C105 74 96 112 98 152C92 210 48 270 40 400H112C108 320 118 250 134 206Q112 180 116 146Q120 106 150 106Q180 106 184 146Q188 180 166 206C182 250 192 320 188 400H260C252 270 208 210 202 152C204 112 195 74 150 74Z"/><path fill="#1d4fa6" d="M202 152C208 210 252 270 260 400H222C222 290 198 230 184 186Q188 170 184 146Z"/><path fill="#f2c7a4" d="M150 106Q120 106 116 146Q118 184 150 194Q182 184 184 146Q180 106 150 106Z"/><path fill="#f2c7a4" d="M150 236Q130 262 138 292H162Q170 262 150 236Z"/><path fill="#c2143f" d="M112 292H188L194 322H106Z"/></g><path d="M14 392V160Q14 60 150 10Q286 60 286 160V392Z" fill="none" stroke="#1a1d4d" stroke-width="12" stroke-linejoin="round"/></svg></div>
+ <form id="form">
+  <label class="w">Tu nombre<input id="f-nombre" autocomplete="name" required></label>
+  <label>Parroquia o colegio<input id="f-inst" autocomplete="organization"></label>
+  <label>Localidad<input id="f-loc"></label>
+  <label class="w">Qué necesitás<select id="f-tipo"><option>Cuadernillo de un santo patrono</option><option>Cuadernillo de una advocación mariana</option><option>Material adaptado para un colegio</option><option>Material adaptado para catequistas o parroquia</option></select></label>
+  <label class="w">Santo, advocación o tema<input id="f-tema" placeholder="Por ejemplo: Virgen del Rosario"></label>
+  <label>Grado o edad<input id="f-edad"></label>
+  <label>Cantidad de encuentros<input id="f-enc" type="number" min="1" inputmode="numeric"></label>
+  <label class="w">Para cuándo lo necesitás<input id="f-fecha" type="date"></label>
+  <div class="w"><a class="btn main" id="f-ir" target="_blank" rel="noopener">Pedir presupuesto por WhatsApp</a><p id="f-msg" role="status">Se abre WhatsApp con el mensaje escrito. Lo revisás y lo enviás vos.</p></div>
+ </form>
+</div></section>
+<section id="comprar" class="band sky"><div class="in"><h2>Cómo comprar</h2>
+ <ol><li><h3>Elegís</h3><p>Sumá tomos sueltos o un pack. El total aparece abajo.</p></li><li><h3>Pedís</h3><p>El botón de WhatsApp lleva tu pedido ya escrito.</p></li><li><h3>Transferís</h3><p>Pagás al alias y mandás el comprobante por el mismo chat.</p></li><li><h3>Recibís</h3><p>Te envío los PDF, listos para imprimir, en 3 días como máximo.</p></li></ol>
+ <div class="row"><div>Alias para transferir<div id="alias">recursos.catequesis</div>Titular: Facundo Andrés</div><button class="btn" id="copiar">Copiar alias</button></div>
+</div></section>
+<section class="band"><div class="in two"><div><h2>Quién los escribe</h2><p>Soy <b>Facundo Andrés</b>, profesor en Ciencias Sagradas y catequista, con 10 años de experiencia en la catequesis escolar. Trabajé y trabajo en colegios primarios y secundarios de mi ciudad.</p><p>Escribí yo los once cuadernillos y sus guías. Cuando me escribís por WhatsApp, hablás directamente conmigo: podés consultarme qué tomo te conviene o pedirme uno a medida.</p></div>
+ <div><h2>Preguntas frecuentes</h2>
+ <details open><summary>¿Son impresos o digitales?</summary><p>Son archivos PDF. No hay envío físico: los recibís y los imprimís donde quieras.</p></details>
+ <details><summary>¿Cuánto tarda en llegar?</summary><p>Como máximo 3 días desde que mandás el comprobante. Los personalizados tienen su propio plazo, que acordamos con el presupuesto.</p></details>
+ <details><summary>¿Qué orientación siguen?</summary><p>Siguen los “Lineamientos para la catequesis escolar”. Son material de autor: no tienen revisión ni aprobación de una autoridad eclesial. Si tu colegio o parroquia necesita evaluarlos antes, podés ver la muestra gratis de cada tomo.</p></details>
+ <details><summary>¿La guía para el catequista se paga aparte?</summary><p>No, está incluida en el precio.</p></details>
+ <details><summary>¿Quiénes pueden usar mi compra?</summary><p>Cada compra individual es para una sola persona. Los archivos no se pueden reenviar, compartir ni revender.</p></details>
+ <details><summary>¿Puedo fotocopiarlo para mi grupo?</summary><p>La idea es que cada uno compre el suyo. Por favor, no fotocopies una compra individual: los escribí yo, y tu compra me ayuda a seguir haciendo más. Si tenés un grupo, elegí la <a href="#grupo">opción para grupos</a>, que sí permite hacer copias.</p></details>
+ <details><summary>¿Puedo ver una muestra?</summary><p>Sí. Tocá “Ver muestra gratis” en cualquier tomo: vas a ver la portada, el índice y el primer encuentro completo. Si la querés en PDF, pedímela por WhatsApp.</p></details>
+ <details><summary>¿Cuánto sale un personalizado?</summary><p>Depende del pedido. Completá el formulario y te paso el presupuesto.</p></details></div></div></section>
+</main>
+<footer class="band"><div class="in"><div><h2>Recursos Catequesis</h2><p>WhatsApp: +54 9 341 623-0136</p><p>Santa Fe, Argentina</p></div><a class="btn wa" target="_blank" rel="noopener">Hacer una consulta</a></div></footer>
+<aside id="bar" aria-label="Tu pedido"><div><div id="sum" aria-live="polite"></div><button id="tip" hidden></button></div><div class="row"><button id="vaciar" hidden>Vaciar</button><a class="btn main" id="pedir" target="_blank" rel="noopener"></a></div></aside>
+<dialog id="mu" aria-labelledby="mu-t"><div class="mh"><h2 id="mu-t"></h2><button id="mu-x">Cerrar</button></div><div id="mu-p" tabindex="0" aria-label="Páginas de la muestra"></div><div class="mf"><div class="row"><button class="btn" id="mu-a">Anterior</button><span id="mu-n" aria-live="polite"></span><button class="btn" id="mu-s">Siguiente</button></div><a class="btn main" id="mu-w" target="_blank" rel="noopener">Pedir la muestra en PDF</a></div></dialog>
+<script>{
+// ====== DATOS PARA MODIFICAR ======
+const TEL='5493416230136', PRECIO=5500, PACK_PRIMARIA=30000, PACK_SECUNDARIA=25000, COLECCION=50000, GRUPO_MAS_DE=10, GRUPO_PRECIO=3000;
+// Tomos del 1 al 11 (Éxodo, el séptimo, sirve para 7.º grado o 1.º año): portada, título, páginas del alumno, páginas de la guía y temas. m = páginas de muestra (muestras/N/1.jpg, 2.jpg...).
+const TOMOS=[
+{img:'portadas/1.jpg',m:6,t:'Dios me ama',pag:72,guia:23,temas:['El mundo','Mi cuerpo','Mi amigo','El pastor','Rezar','María','La Biblia','Familia']},
+{img:'portadas/2.jpg',m:6,t:'Dios es amor',pag:72,guia:23,temas:['Trinidad','Dios Padre','Familia','María','Iglesia','Ángeles','Santos']},
+{img:'portadas/3.jpg',m:6,t:'Jesús, mi amigo',pag:92,guia:29,temas:['Mi amigo','La Biblia','Apóstoles','El Reino','Su Palabra','Mandamientos','Sacramentos','El Padre','Confesión','La Iglesia','Santos','María']},
+{img:'portadas/4.jpg',m:6,t:'Jesús, Pan de Vida',pag:104,guia:31,temas:['La gracia','Sacramentos','Libertad','El perdón','La Cena','La misa','Su Cuerpo','Comunión','Sagrarios','La Iglesia','Las notas','Santos']},
+{img:'portadas/5.jpg',m:6,t:'Jesús, nuestro camino',pag:88,guia:25,temas:['Dios se da a conocer','La fe: nuestra respuesta','La Santísima Trinidad','Creados a imagen y semejanza','Las bienaventuranzas','El Reino de Dios','Las virtudes','Vicios y remedios','Los signos y la liturgia','Los sacramentos','La Iglesia, Pueblo de Dios']},
+{img:'portadas/6.jpg',m:6,t:'Testigos de Jesús',pag:88,guia:25,temas:['¿Quién quiero ser?','Los sacramentos, signos de salvación','¿Quién es el Espíritu Santo?','Un Dios que actúa','La Confirmación','Los siete dones','Los frutos del Espíritu','El rito, paso a paso','Padrinos y comunidad','Testigos de Jesús']},
+{img:'portadas/7.jpg',m:8,t:'Éxodo',pag:92,guia:25,temas:['Un libro que son 73','Confiar','Un Reino sin ejército','Doce amigos raros','Señales','Gente de verdad','¿Para qué soy bueno?','La chica de Nazaret','El último timbre']},
+{img:'portadas/8.jpg',m:7,t:'Jesús de Nazaret',pag:70,guia:26,temas:['Una tierra de verdad','Un pueblo que espera','Treinta años sin noticias','La voz y el desierto','Más que un maestro','Historias que crecen','Señales','Una mesa para todos','Hasta el final','El camino sigue']},
+{img:'portadas/9.jpg',m:5,t:'Siete encuentros',pag:61,guia:17,temas:['Dios sale al encuentro','Signos y símbolos','Los siete sacramentos','Bautismo','Confirmación','Eucaristía','Reconciliación','Unción de los enfermos','Orden sagrado','Matrimonio','Mi línea de encuentros']},
+{img:'portadas/10.jpg',m:6,t:'Mi proyecto de vida',pag:64,guia:14,temas:['¿Quién soy? Mi historia','Mis dones y mis límites','Valores, libertad y decisiones','Vínculos sanos y afectividad','La vida como vocación','Discernir y decidir','Estudio, trabajo y misión','Mi proyecto de vida']},
+{img:'portadas/11.jpg',m:6,t:'La ciudad de todos',pag:62,guia:14,temas:['Cosas nuevas','Nadie sobra','Lo que es de todos','Pan y trabajo','Nadie se salva solo','La casa común','Babel o Jerusalén','La mejor política']}];
+// ==================================
+const $=i=>document.getElementById(i),pesos=n=>'$'+n.toLocaleString('es-AR'),wa=t=>'https://wa.me/'+TEL+'?text='+encodeURIComponent(t);
+const T=[...TOMOS.keys()],EX=6,F=['f-nombre','f-inst','f-loc','f-tipo','f-tema','f-edad','f-enc','f-fecha'];
+const PC=['#ffcf3f','#ff9f1c','#ffe07a','#ff7a3d'],SC=['#c2143f','#2f6fd0','#e4467a','#5a3fb0'];
+let P=7,fil='',sel=new Set(),ab=new Set();
+const prim=i=>i<P,sec=i=>i>=EX,num=i=>prim(i)?i+1:i-EX+1,doble=i=>i===EX&&P===7;
+const nom=i=>num(i)+(prim(i)?'° grado':'° año'),largo=i=>nom(i)+(prim(i)?' de primaria':' de secundaria')+(doble(i)?' o 1° año de secundaria':'');
+const edad=i=>doble(i)?'12 a 13':prim(i)?i+6:num(i)+P+5;
+const col=i=>prim(i)?PC[i%4]:SC[(i-EX)%4],tin=i=>prim(i)?'#1a1d4d':'#fff';
+const grupo={p:()=>T.filter(prim),s:()=>T.filter(sec),t:()=>T};
+// Cobra siempre la combinación más barata entre tomos sueltos y packs completos.
+const costo=s=>{const pk=[['p',PACK_PRIMARIA],['s',PACK_SECUNDARIA],['t',COLECCION]].map(([k,v])=>[grupo[k](),v]).filter(([g])=>g.every(i=>s.has(i)));let m=s.size*PRECIO;for(let b=1;b<1<<pk.length;b++){const c=new Set();let v=0;pk.forEach(([g,x],j)=>{if(b>>j&1){v+=x;g.forEach(i=>c.add(i))}});m=Math.min(m,v+(s.size-c.size)*PRECIO)}return m};
+const nombre={p:'primaria completa',s:'secundaria completa',t:'la colección completa'};
+const tog=i=>{sel.has(i)?sel.delete(i):sel.add(i);pintar()};
+function rosa(){
+ const A=360/T.length;
+ const pet='M-17-72L-40-168A40 40 0 0 1 40-168L17-72A74 74 0 0 0-17-72Z',arco='M0 243A243 243 0 0 1 0-243A243 243 0 0 1 0 243';
+ $('rosa').innerHTML=`<defs><path id="ar" d="${arco}"/><radialGradient id="lz"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><circle r="270" fill="#1a1d4d"/><circle r="232" fill="#6fb8e6"/><circle r="232" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>`+
+ [[(P-1)/2*A,'Primaria'],[(P+10)/2*A,'Secundaria']].map(([a,t])=>`<text transform="rotate(${a})" fill="#fff" font-size="26"><textPath href="#ar" startOffset="50%" text-anchor="middle">${t}</textPath></text>`).join('')+
+ T.map(i=>`<circle r="15" cy="-208" transform="rotate(${(i+.5)*A})" fill="${i%2?'#ffcf3f':'#fff'}" stroke="#1a1d4d" stroke-width="5"/>`).join('')+
+ T.map(i=>{const on=sel.has(i),a=i*A;return `<g role="button" tabindex="0" data-i="${i}" aria-pressed="${on}" aria-label="${largo(i)}"><g transform="rotate(${a})"><path class="v" d="${pet}" fill="${on?'#fff':col(i)}" stroke="#1a1d4d" stroke-width="5"/><path d="M0-74V-208A40 40 0 0 1 40-168L17-72Z" fill="#1a1d4d" opacity=".13"/><path d="M0-84L11-108L0-134L-11-108Z" fill="${on?col(i):'#fff'}" opacity=".85" stroke="#1a1d4d" stroke-width="3"/></g><text x="${168*Math.sin(a*Math.PI/180)}" y="${-168*Math.cos(a*Math.PI/180)+12}" text-anchor="middle" font-size="${doble(i)?25:36}" fill="${on?'#1a1d4d':tin(i)}">${doble(i)?'7° / 1°':num(i)+'°'}</text></g>`}).join('')+
+ `<circle r="68" fill="#2f6fd0" stroke="#1a1d4d" stroke-width="6"/><path d="M-7-54H7V-36H24V-22H7V8H-7V-22H-24V-36H-7Z" fill="#ffcf3f" stroke="#1a1d4d" stroke-width="3"/><path d="M0 18Q-22 4-48 10V38Q-22 32 0 46Z" fill="#fff" stroke="#1a1d4d" stroke-width="3"/><path d="M0 18Q22 4 48 10V38Q22 32 0 46Z" fill="#d6e8f7" stroke="#1a1d4d" stroke-width="3"/><circle r="225" fill="url(#lz)" pointer-events="none" opacity=".5"/>`;
+}
+function pintar(){
+ const act=document.activeElement,foco=act?.dataset?.i!==undefined?[act.closest('#rosa')?'#rosa':'#cat',act.dataset.i]:null;
+ rosa();
+ $('cat').innerHTML=T.filter(i=>!fil||(fil==='p'?prim(i):sec(i))).map(i=>{const m=TOMOS[i];return `<article><img src="${m.img}" alt="Portada de ${m.t}" width="516" height="730" loading="lazy"><h3>${m.t||nom(i)}</h3><p>${m.t?largo(i)+'. ':''}${edad(i)} años aprox.${m.pag?`<br>${m.pag} páginas + guía de ${m.guia}`:'<br>PDF con guía'}<br><b>${pesos(PRECIO)}</b></p>${m.temas?`<details data-t="${i}"${ab.has(i)?' open':''}><summary>Ver temas</summary><ul>${m.temas.map(x=>`<li>${x}</li>`).join('')}</ul></details>`:''}<button class="ver" data-m="${i}" aria-label="Ver muestra gratis de ${m.t}">Ver muestra gratis</button><button class="btn" data-i="${i}" aria-pressed="${sel.has(i)}" aria-label="${sel.has(i)?'Quitar':'Agregar'} ${largo(i)}">${sel.has(i)?'Agregado':'Agregar'}</button></article>`}).join('');
+ $('nota').textContent=P===7?'Éxodo sirve para 7° grado o para 1° año: elegís en cuál usarlo.':'Éxodo es el tomo de 1° año, y también sirve para 7° grado. El de 6° año se prepara por encargo.';$('sexto').hidden=P!==6;$('nota2').hidden=P!==7;
+ $('packs').innerHTML=[['p','Primaria completa'],['s','Secundaria completa'],['t','Colección completa']].map(([k,t])=>{const g=grupo[k](),c=costo(new Set(g)),a=g.length*PRECIO-c;return `<article><h3>${t}</h3><strong>${pesos(c)}</strong><p>${g.length} tomos con sus guías.${a>0?` Ahorrás ${pesos(a)} frente a comprarlos sueltos.`:''}</p><button class="btn" data-k="${k}">${g.every(i=>sel.has(i))?'Ya está en tu pedido':'Agregar al pedido'}</button></article>`}).join('');
+ grupos();
+ document.querySelectorAll('[data-d]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.d===P));
+ document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===fil));
+ const c=costo(sel),n=sel.size;
+ $('sum').innerHTML=n?`${n} ${n>1?'tomos':'tomo'}: <b>${pesos(c)}</b>`:'Todavía no elegiste tomos';
+ let m=null;if(n)for(const k of 'pst'){const s=new Set([...sel,...grupo[k]()]),x=costo(s);if(s.size>n&&x<=c&&(!m||x<m.x||(x===m.x&&s.size>m.s)))m={k,x,s:s.size}}
+ $('tip').hidden=!m;if(m){$('tip').textContent=`Te conviene ${nombre[m.k]}: ${m.s} tomos por ${pesos(m.x)}`;$('tip').dataset.k=m.k}
+ $('vaciar').hidden=!n;$('pedir').textContent=n?'Pedir por WhatsApp':'Consultar por WhatsApp';
+ $('pedir').href=wa(n?`Hola, quiero pedir estos cuadernillos de catequesis en PDF:\n${T.filter(i=>sel.has(i)).map(i=>'- '+largo(i)+(TOMOS[i].t?' ('+TOMOS[i].t+')':'')).join('\n')}\n\nTotal: ${pesos(c)}`:'Hola, quiero hacer una consulta sobre los cuadernillos de catequesis.');
+ if(foco)document.querySelector(`${foco[0]} [data-i="${foco[1]}"]`)?.focus({preventScroll:true});
+ try{localStorage.setItem('rc-pedido-11',JSON.stringify({P,sel:[...sel]}))}catch{}
+}
+function grupos(){
+ const q=$('g-tomo'),i=+(q.value||0),n=Math.floor(+$('g-cant').value)||0,ok=n>GRUPO_MAS_DE;q.innerHTML=T.map(j=>`<option value="${j}">${largo(j)}: ${TOMOS[j].t}</option>`).join('');q.value=i;
+ const que=`${TOMOS[i].t} (${largo(i)})`;
+ $('g-res').innerHTML=ok?`${n} ejemplares<br><strong>${pesos(n*GRUPO_PRECIO)}</strong>`:`El precio de grupo es para más de ${GRUPO_MAS_DE} ejemplares. Por menos, escribime y acordamos.`;
+ $('g-ir').textContent=ok?'Pedir para mi grupo':'Consultar precio';
+ $('g-ir').href=wa(ok?`Hola, quiero la opción para grupos: ${n} ejemplares de ${que}.\n\nTotal: ${pesos(n*GRUPO_PRECIO)}`:`Hola, quiero consultar el precio para un grupo${n>0?' de '+n+(n>1?' ejemplares':' ejemplar'):''}, tomo ${que}.`);
+}
+function formu(){
+ const v=i=>$(i).value.trim(),f=v('f-fecha').split('-').reverse().join('/');
+ $('f-ir').href=wa('Hola, quiero pedir presupuesto para un material personalizado.\n'+[['Nombre',v('f-nombre')],['Institución',v('f-inst')],['Localidad',v('f-loc')],['Pedido',v('f-tipo')],['Santo, advocación o tema',v('f-tema')],['Grado o edad',v('f-edad')],['Encuentros',v('f-enc')],['Para cuándo',f]].filter(x=>x[1]).map(x=>x.join(': ')).join('\n'));
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-i],[data-k],[data-d],[data-f]');if(!b)return;const d=b.dataset;
+ if(d.i!==undefined)tog(+d.i);else if(d.k){grupo[d.k]().forEach(i=>sel.add(i));pintar()}else if(d.d){P=+d.d;pintar()}else{fil=d.f;pintar()}
+});
+$('rosa').addEventListener('keydown',e=>{const g=e.target.closest('[data-i]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();tog(+g.dataset.i)}});
+$('cat').addEventListener('toggle',e=>{const i=+e.target.dataset.t;e.target.open?ab.add(i):ab.delete(i)},true);
+let mi=0;const pg=()=>Math.round($('mu-p').scrollLeft/$('mu-p').clientWidth),cuenta=()=>{const k=pg();$('mu-n').textContent=k+1+' / '+TOMOS[mi].m;$('mu-a').disabled=k<1;$('mu-s').disabled=k>=TOMOS[mi].m-1};
+const ir=d=>{const q=$('mu-p');q.scrollTo({left:(pg()+d)*q.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+const abrir=i=>{mi=i;const m=TOMOS[i];$('mu-t').textContent=m.t;$('mu-p').innerHTML=Array.from({length:m.m},(_,k)=>`<div><img src="muestras/${i+1}/${k+1}.jpg" alt="${m.t}, página ${k+1} de la muestra" width="794" height="1123" ${k>1?'loading="lazy"':''}></div>`).join('');$('mu-w').href=wa('Hola, quisiera recibir en PDF la muestra gratis de '+m.t+' ('+largo(i)+').');$('mu').showModal();$('mu-p').scrollLeft=0;cuenta()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b)abrir(+b.dataset.m)});
+$('mu-x').onclick=()=>$('mu').close();$('mu-a').onclick=()=>ir(-1);$('mu-s').onclick=()=>ir(1);$('mu-p').addEventListener('scroll',cuenta);
+$('mu').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();ir(e.key==='ArrowRight'?1:-1)}});
+$('vaciar').onclick=()=>{sel.clear();pintar()};
+$('form').addEventListener('input',formu);$('form').addEventListener('submit',e=>{e.preventDefault();$('f-ir').focus()});
+$('f-ir').addEventListener('click',e=>{if(!$('f-nombre').value.trim()){e.preventDefault();$('f-msg').textContent='Escribí tu nombre para armar el mensaje.';$('f-nombre').focus()}});
+$('copiar').onclick=async()=>{try{await navigator.clipboard.writeText('recursos.catequesis');$('copiar').textContent='Alias copiado'}catch{$('copiar').textContent='Copialo a mano'}};
+document.querySelector('.wa').href=wa('Hola, quiero hacer una consulta sobre los cuadernillos de catequesis.');
+$('sexto-ir').href=wa('Hola, quiero encargar un cuadernillo de catequesis para 6° año de secundaria.');
+$('unit').textContent=pesos(PRECIO);$('g-un').textContent=pesos(GRUPO_PRECIO);$('g-min').textContent=GRUPO_MAS_DE;$('g-tomo').onchange=$('g-cant').oninput=grupos;$('g-otro').href=wa('Hola, quiero acordar un precio para un grupo. Necesito estos tomos y cantidades: ');
+const poner=s=>{if(s?.P===6||s?.P===7)P=s.P;if(Array.isArray(s?.sel))sel=new Set(s.sel.filter(i=>T.includes(i)))};
+try{poner(JSON.parse(localStorage.getItem('rc-pedido-11')))}catch{}
+const ini=d=>{poner(d);if(d?.f)F.forEach((i,k)=>{if(d.f[k])$(i).value=d.f[k]});pintar();formu()};
+const h=window.claude?.hot;h?.snapshot?.(()=>({P,sel:[...sel],f:F.map(i=>$(i).value)}));
+h?.ready?h.ready(ini):ini(h?.data??{});
+}</script></body></html>

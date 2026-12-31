@@ -1,0 +1,16 @@
+# Material pago: este repositorio es público, no subir nunca
+completos/
+para-grupos/
+cuadernillos-completos.zip
+cuadernillos-para-grupos.zip
+*-cuadernillo.pdf
+*-guia.pdf
+*-para-grupo.pdf
+
+# Claves y archivos locales
+.env*
+*.pem
+*.key
+node_modules/
+__pycache__/
+*.zip
